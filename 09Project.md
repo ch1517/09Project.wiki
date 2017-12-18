@@ -2,9 +2,9 @@
 
 ## 1주차 : 프로젝트 제안서 & 스토리 보드 작성 
 ### 프로젝트 제안서
- http://ekfms35.dothome.co.kr/09project.hwp
+http://ekfms35.dothome.co.kr/09project.hwp
 ### 스토리 보드
- http://ekfms35.dothome.co.kr/09project_sb.pptx
+http://ekfms35.dothome.co.kr/09project_sb.pptx
 ## 2주차 : 회원가입 & 로그인/로그아웃 기능
 ### 회원가입 기능 구현
 * 비밀번호 확인 필드로 비밀번호 동일 여부 확인
